@@ -8,15 +8,15 @@
 ## Мои выступления: 
 
 ### 2026
-[![HolyJS — Самое большое легаси, с которым мы работаем, — веб-платформа](./assets/img/7.png)](https://holyjs.ru/talks/20011365-the-biggest-legacy-we-work-with-is-the-web-platform/)
+[![HolyJS — Самое большое легаси, с которым мы работаем, — веб-платформа](./assets/img/7.jpg)](https://holyjs.ru/talks/20011365-the-biggest-legacy-we-work-with-is-the-web-platform/)
 
 
-[![HolyJS — Автостопом по веб-платформе](./assets/img/6.png)](https://youtu.be/ozHEtI1qrX4?si=ONkb-zSLzp8OChIz](https://www.youtube.com/watch?v=AMiwkbM1SVo))
+[![HolyJS — Автостопом по веб-платформе](./assets/img/6.jpeg)](https://youtu.be/ozHEtI1qrX4?si=ONkb-zSLzp8OChIz](https://www.youtube.com/watch?v=AMiwkbM1SVo))
 
 
 
 ### 2025
-[![CODEFEST — State of Frontend](./assets/img/5.png)](https://youtu.be/ozHEtI1qrX4?si=ONkb-zSLzp8OChIz](https://www.youtube.com/watch?v=AMiwkbM1SVo))
+[![CODEFEST — State of Frontend](./assets/img/5.jgp)](https://youtu.be/ozHEtI1qrX4?si=ONkb-zSLzp8OChIz](https://www.youtube.com/watch?v=AMiwkbM1SVo))
 
 
 ### 2024
