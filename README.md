@@ -2,11 +2,22 @@
 
 Я руковожу группой разработки интерфейсов в Департаменте Вычислительной Биологии в BIOCAD. 
 
-Также я участвую в организации [SPB Frontend](https://spb-frontend.ru/).
 
 Скорее всего вы сюда зашли, так как были на моем выступлении или смотрели его в записи. Спасибо ❤️
 
 ## Мои выступления: 
+
+### 2026
+[![HolyJS — Самое большое легаси, с которым мы работаем, — веб-платформа](./assets/img/7.png)](https://holyjs.ru/talks/20011365-the-biggest-legacy-we-work-with-is-the-web-platform/)
+
+
+[![HolyJS — Автостопом по веб-платформе](./assets/img/6.png)](https://youtu.be/ozHEtI1qrX4?si=ONkb-zSLzp8OChIz](https://www.youtube.com/watch?v=AMiwkbM1SVo))
+
+
+
+### 2025
+[![CODEFEST — State of Frontend](./assets/img/5.png)](https://youtu.be/ozHEtI1qrX4?si=ONkb-zSLzp8OChIz](https://www.youtube.com/watch?v=AMiwkbM1SVo))
+
 
 ### 2024
 [![HolyJS — Как строку букв превратить в боль для разработчика, или Интерфейсы в биотехе](./assets/img/4.png)](https://youtu.be/ozHEtI1qrX4?si=ONkb-zSLzp8OChIz)
